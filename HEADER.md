@@ -109,7 +109,7 @@ and the module checks them at plan.
 | Tier | Value | Parameters in an account and Region | Charge |
 |------|-------|-------------------------------------|--------|
 | `Standard` | up to 4 KB | 10,000 | none, unless the account turns on higher throughput |
-| `Advanced` | up to 8 KB | 100,000 | $0.05 a month each, and $0.05 for every 10,000 API interactions |
+| `Advanced` | up to 8 KB | 100,000 | for each parameter each month, and for API interactions |
 
 `Intelligent-Tiering` makes a parameter `Advanced` only when it has to be. Going back from `Advanced`
 to `Standard` replaces the parameter. Only an `Advanced` parameter can be shared with another
